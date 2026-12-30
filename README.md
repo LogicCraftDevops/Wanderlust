@@ -17,14 +17,69 @@ Wanderlust is a full-stack web application inspired by travel accommodation plat
 
 ## Tech Stack
 
-Frontend : HTML, CSS, JavaScript, EJS, Bootstrap 
-Backend : Node.js, Express.js 
-Database : MongoDB, Mongoose 
-Authentication : Passport.js, Express Session 
-Image Storage : Cloudinary 
-Maps & Location : Mapbox 
-Version Control : Git, GitHub 
+Frontend : HTML, CSS, JavaScript, EJS, Bootstrap.
+Backend : Node.js, Express.js.
+Database : MongoDB, Mongoose.
+Authentication : Passport.js, Express Session.
+Image Storage : Cloudinary.
+Maps & Location : Mapbox.
+Version Control : Git, GitHub.
 
+Project Structure
+
+Wanderlust/
+│
+├── controllers/
+├── init/
+├── models/
+├── public/
+├── routes/
+├── utils/
+├── views/
+│
+├── .gitignore
+├── app.js
+├── cloudConfig.js
+├── middleware.js
+├── package.json
+├── package-lock.json
+└── schema.js
+
+Installation and Setup
+
+1. Clone the repository
+
+git clone https://github.com/LogicCraftDevops/Wanderlust.git
+
+2. Navigate to the project directory
+
+cd Wanderlust
+
+3. Install dependencies
+
+npm install
+
+4. Configure environment variables
+
+Create a .env file in the root directory and configure the required credentials and connection strings.
+
+Required configuration may include:
+
+MongoDB connection URL
+
+Mapbox access token
+
+Cloudinary credentials
+
+Session secret
+
+Never commit your .env file or expose private credentials.
+
+5. Start the application
+
+node app.js
+
+Open the local URL displayed by your application in your browser.
 
 ## Learning Outcomes
 
