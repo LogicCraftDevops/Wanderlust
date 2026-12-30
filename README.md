@@ -17,16 +17,17 @@ Wanderlust is a full-stack web application inspired by travel accommodation plat
 
 ## Tech Stack
 
-Frontend : HTML, CSS, JavaScript, EJS, Bootstrap.
-Backend : Node.js, Express.js.
-Database : MongoDB, Mongoose.
-Authentication : Passport.js, Express Session.
-Image Storage : Cloudinary.
-Maps & Location : Mapbox.
-Version Control : Git, GitHub.
+**Frontend : HTML, CSS, JavaScript, EJS, Bootstrap
+**Backend | Node.js, Express.js 
+**Database : MongoDB, Mongoose 
+**Authentication : Passport.js, Express Session 
+**Image Storage : Cloudinary 
+**Maps & Location : Mapbox 
+**Version Control : Git, GitHub 
 
-Project Structure
+## Project Structure
 
+```text
 Wanderlust/
 │
 ├── controllers/
@@ -44,40 +45,45 @@ Wanderlust/
 ├── package.json
 ├── package-lock.json
 └── schema.js
+```
 
-Installation and Setup
+## Installation and Setup
 
-1. Clone the repository
+**1. Clone the repository**
 
+```bash
 git clone https://github.com/LogicCraftDevops/Wanderlust.git
+```
 
-2. Navigate to the project directory
+**2. Navigate to the project directory**
 
+```bash
 cd Wanderlust
+```
 
-3. Install dependencies
+**3. Install dependencies**
 
+```bash
 npm install
+```
 
-4. Configure environment variables
+**4. Configure environment variables**
 
-Create a .env file in the root directory and configure the required credentials and connection strings.
+Create a `.env` file in the root directory and configure the required credentials and connection strings.
 
 Required configuration may include:
+- MongoDB connection URL
+- Mapbox access token
+- Cloudinary credentials
+- Session secret
 
-MongoDB connection URL
+Never commit your `.env` file or expose private credentials.
 
-Mapbox access token
+**5. Start the application**
 
-Cloudinary credentials
-
-Session secret
-
-Never commit your .env file or expose private credentials.
-
-5. Start the application
-
+```bash
 node app.js
+```
 
 Open the local URL displayed by your application in your browser.
 
