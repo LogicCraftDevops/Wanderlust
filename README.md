@@ -17,13 +17,13 @@ Wanderlust is a full-stack web application inspired by travel accommodation plat
 
 ## Tech Stack
 
-**Frontend : HTML, CSS, JavaScript, EJS, Bootstrap**
-**Backend : Node.js, Express.js**
-**Database : MongoDB, Mongoose**
-**Authentication : Passport.js, Express Session**
-**Image Storage : Cloudinary**
-**Maps & Location : Mapbox**
-**Version Control : Git, GitHub**
+- **Frontend : HTML, CSS, JavaScript, EJS, Bootstrap**
+- **Backend : Node.js, Express.js**
+- **Database : MongoDB, Mongoose**
+- **Authentication : Passport.js, Express Session**
+- **Image Storage : Cloudinary**
+- **Maps & Location : Mapbox**
+- **Version Control : Git, GitHub**
 
 ## Project Structure
 
