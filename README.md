@@ -1,4 +1,4 @@
-Wanderlust – Full-Stack Travel Listing Platform
+# Wanderlust – Full-Stack Travel Listing Platform
 
 Wanderlust is a full-stack web application inspired by travel accommodation platforms. It allows users to explore travel destinations, browse accommodation listings, and manage their own property listings through an interactive web interface.
 
