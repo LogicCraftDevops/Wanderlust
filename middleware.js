@@ -12,6 +12,21 @@ module.exports.isLoggedIn = (req, res, next) => {
     next();
 };
 
+// Admin Authorization
+module.exports.isAdmin = (req, res, next) => {
+    if (!req.isAuthenticated()) {
+        req.flash("error", "Please login first!");
+        return res.redirect("/login");
+    }
+
+    if (!req.user.isAdmin) {
+        req.flash("error", "Only administrators can create listings!");
+        return res.redirect("/listings");
+    }
+
+    next();
+};
+
 module.exports.saveRedirectUrl = (req, res, next) => {
     if(req.session.redirectUrl) {
         res.locals.redirectUrl = req.session.redirectUrl;
@@ -60,3 +75,9 @@ module.exports.isReviewAuthor = async(req, res, next) => {
     }
     next();
 };
+
+
+
+
+
+
